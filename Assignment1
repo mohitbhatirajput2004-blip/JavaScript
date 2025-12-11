@@ -1,0 +1,233 @@
+/*
+let role = "manager"
+if (role === "admin") {
+    console.log("Access Granted");
+} 
+else if (role === "manager") {
+    if (loginTime >= 9 && loginTime <= 18) {
+        console.log("Access Granted");
+    } else {
+        console.log("Access Denied");
+    }
+} 
+else {
+    console.log("Access Denied");
+}
+
+switch (role) {
+    case "admin":
+        console.log("Access Granted");
+        break;
+
+    case "manager":
+        (loginTime >= 9 && loginTime <= 18)
+            ? console.log("Access Granted")
+            : console.log("Access Denied");
+        break;
+
+    default:
+        console.log("Access Denied");
+}
+let access =
+    (role === "admin" || (role === "manager" && loginTime >= 9 && loginTime <= 18))
+    ? "Access Granted"
+    : "Access Denied";
+
+console.log(access);
+
+*/
+
+
+// ques2
+/*
+let amount=6000;
+let discount ;
+
+if (amount >= 10000) {
+    discount = 25;
+} 
+else if (amount >= 5000) {
+    discount = 15;
+} 
+else if (amount >= 2000) {
+    discount = 10;
+} 
+else {
+    discount = 0;
+}
+
+console.log(discount);
+
+let category;
+
+if (amount >= 10000) category = 1;
+else if (amount >= 5000) category = 2;
+else if (amount >= 2000) category = 3;
+else category = 4;
+
+switch (category) {
+    case 1: discount = 25; break;
+    case 2: discount = 15; break;
+    case 3: discount = 10; break;
+    default: discount = 0;
+}
+
+console.log(discount);
+
+let discount2 =
+    amount >= 10000 ? 25 :
+    amount >= 5000  ? 15 :
+    amount >= 2000  ? 10 : 0;
+
+console.log(discount2);
+
+*/
+//que3
+ //let stat = "PENDING"
+/*if (stat === "PENDING") {
+    console.log("Your order is pending.");
+}
+else if (stat === "DISPATCHED") {
+    console.log("Your order has been dispatched.");
+}
+else if (stat === "SHIPPED") {
+    console.log("Your order is on the way.");
+}
+else if (stat === "DELIVERED") {
+    console.log("Your order has been delivered.");
+}
+else if (stat === "CANCELLED") {
+    console.log("Your order was cancelled.");
+}
+else {
+    console.log("Invalid status.");
+}
+
+switch (stat) {
+    case "PENDING":
+        console.log("Your order is pending.");
+        break;
+    case "DISPATCHED":
+        console.log("Your order has been dispatched.");
+        break;
+    case "SHIPPED":
+        console.log("Your order is on the way.");
+        break;
+    case "DELIVERED":
+        console.log("Your order has been delivered.");
+        break;
+    case "CANCELLED":
+        console.log("Your order was cancelled.");
+        break;
+    default:
+        console.log("Invalid status.");
+}
+        let message =
+    status === "PENDING" ? "Your order is pending." :
+    status === "DISPATCHED" ? "Your order has been dispatched." :
+    status === "SHIPPED" ? "Your order is on the way." :
+    status === "DELIVERED" ? "Your order has been delivered." :
+    status === "CANCELLED" ? "Your order was cancelled." :
+    "Invalid status.";
+
+console.log(message);
+
+        */
+
+//que4
+//let failedAttempts=7
+
+/*
+if (failedAttempts > 5) {
+    console.log("User Blocked");
+} else {
+    console.log("Login Allowed");
+}
+
+let flag = failedAttempts > 5 ? 1 : 0;
+
+switch (flag) {
+    case 1:
+        console.log("User Blocked");
+        break;
+    default:
+        console.log("Login Allowed");
+}
+
+let result = failedAttempts > 5 ? "User Blocked" : "Login Allowed";
+console.log(result);
+
+
+*/
+
+//que5
+
+/*
+let paymentMethod = "WALLET"
+let amount = 2000;
+let walletBalance=2500
+if (paymentMethod === "UPI") {
+    if (amount >= 1 && amount <= 100000)
+        console.log("Payment Allowed");
+    else
+        console.log("Invalid UPI amount");
+}
+else if (paymentMethod === "CARD") {
+    if (amount >= 100)
+        console.log("Payment Allowed");
+    else
+        console.log("Minimum ₹100 required for card payment");
+}
+else if (paymentMethod === "WALLET") {
+    if (walletBalance >= amount)
+        console.log("Payment Allowed");
+    else
+        console.log("Insufficient Wallet Balance");
+}
+else {
+    console.log("Invalid Payment Method");
+}
+
+switch (paymentMethod) {
+
+    case "UPI":
+        console.log(
+            (amount >= 1 && amount <= 100000)
+            ? "Payment Allowed"
+            : "Invalid UPI amount"
+        );
+        break;
+
+    case "CARD":
+        console.log(
+            (amount >= 100)
+            ? "Payment Allowed"
+            : "Minimum ₹100 required for card payment"
+        );
+        break;
+
+    case "WALLET":
+        console.log(
+            (walletBalance >= amount)
+            ? "Payment Allowed"
+            : "Insufficient Wallet Balance"
+        );
+        break;
+
+    default:
+        console.log("Invalid Payment Method");
+}
+
+let paymentResult =
+    paymentMethod === "UPI" ?
+        ((amount >= 1 && amount <= 100000) ? "Payment Allowed" : "Invalid UPI amount") :
+    paymentMethod === "CARD" ?
+        ((amount >= 100) ? "Payment Allowed" : "Minimum ₹100 required for card payment") :
+    paymentMethod === "WALLET" ?
+        ((walletBalance >= amount) ? "Payment Allowed" : "Insufficient Wallet Balance") :
+    "Invalid Payment Method";
+
+console.log(paymentResult);
+
+
+*/
